@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "google-sheets": {
+      "command": "node",
+      "args": ["C:/Users/HP/OneDrive/Desktop/MCP SERVER/server.js"],
+      "env": {
+        "GOOGLE_SHEET_ID": "1c7WgDBfS52LErv7GgveETy_J91v6hfbr_VT6-4MJvbQ",
+        "GOOGLE_CREDENTIALS_PATH": "C:/Users/HP/OneDrive/Desktop/MCP SERVER/credentials.json"
+      }
+    }
+  }
+}
